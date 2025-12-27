@@ -1,0 +1,22 @@
+# Keep the build context small
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Editor/OS
+.vscode/
+.DS_Store
+
+# VCS
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+**/Dockerfile
+
+# Python envs
+.venv/
+venv/
