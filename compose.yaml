@@ -1,0 +1,12 @@
+name: hand_sppiner
+
+services:
+  spinner:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: hand_sppiner-spinner
+    stdin_open: true
+    tty: true
+    volumes:
+      - ../src:/app/src:ro
